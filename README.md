@@ -1,16 +1,20 @@
-# React + Vite
+# T4 - Prática 1: Componentes React
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Este projeto foi desenvolvido como parte da Trilha 4 (Introdução ao React). O objetivo é criar uma aplicação React básica utilizando componentes funcionais, props e renderização de listas com `.map()`.
 
-Currently, two official plugins are available:
+## 🎯 O que foi implementado
+- **Componentes Funcionais:** `Header`, `Footer`, `CardCurso` e `CardProfessor`.
+- **Props:** Os dados dos cursos e professores são passados do `App.jsx` para os componentes filhos.
+- **Listas e Keys:** Uso do método `.map()` para renderizar dinamicamente os cards de cursos e professores, com a propriedade `key` para otimização.
+- **Estilização:** CSS puro integrado ao React, com design premium (Dark Mode).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tecnologias Utilizadas
+- React
+- Vite
+- CSS3
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🚀 Como executar
+1. Clone o repositório.
+2. No terminal, rode `npm install` para instalar as dependências.
+3. Rode `npm run dev` para iniciar o servidor local.
+4. Acesse `http://localhost:5173` no navegador.
